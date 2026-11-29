@@ -1,0 +1,27 @@
+{{- $re := `^!\[([^\]]*)\]\((\S+?)(?:\s+"([^"]*)")?\)(?:\s*\|\s*(.*))?$` -}}
+{{- $items := slice -}}
+{{- range split (replace .Inner "\r\n" "\n") "\n" -}}
+	{{- $line := trim . " \t" -}}
+	{{- with findRESubmatch $re $line -}}
+		{{- $m := index . 0 -}}
+		{{- $items = $items | append (dict "alt" (index $m 1) "src" (index $m 2) "title" (index $m 3) "cap" (trim (index $m 4) " ")) -}}
+	{{- end -}}
+{{- end -}}
+{{- if $items -}}
+<div class="img-row img-row--{{ len $items }}">
+	{{- range $items }}
+	{{- $dims := "" -}}
+	{{- if not (strings.HasSuffix .src ".svg") -}}
+		{{- with try (imageConfig (path.Join "static" .src)) -}}
+			{{- if not .Err }}{{ with .Value }}{{ $dims = printf ` width="%d" height="%d"` .Width .Height }}{{ end }}{{ end -}}
+		{{- end -}}
+	{{- end }}
+	<figure class="img-row__item">
+		<img src="{{ .src }}" alt="{{ .alt }}"{{ with .title }} title="{{ . }}"{{ end }}{{ $dims | safeHTMLAttr }} loading="lazy" decoding="async">
+		{{- with .cap }}
+		<figcaption>{{ . }}</figcaption>
+		{{- end }}
+	</figure>
+	{{- end }}
+</div>
+{{- end -}}

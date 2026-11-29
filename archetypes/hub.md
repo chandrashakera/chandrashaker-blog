@@ -7,7 +7,7 @@ lastmod: {{ .Date }}
 draft: true
 hubPage: true
 categories: ["Next-Gen Networks Explained"]
-clusters: []           # e.g. ["6g"], ["edge"], ["iot-security"]
+clusters: []           # e.g. ["6g"], ["5g-advanced"], ["edge"], ["iot-security"]
 tags: []
 images: []             # required for og:image (first image)
 thumbnail: ""          # mainroad display thumbnail
