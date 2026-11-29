@@ -1,0 +1,40 @@
+{{- $isAbout := and .IsPage (eq .RelPermalink "/about/") -}}
+{{- if or .IsHome $isAbout -}}
+{{- $base := site.Home.Permalink -}}
+{{- $personID := printf "%s#person" $base -}}
+{{- $person := dict
+	"@type" "Person"
+	"@id" $personID
+	"name" "Chandra Shaker"
+	"alternateName" "A. Chandra Shaker Arrabotu"
+	"jobTitle" "Assistant Professor"
+	"url" (printf "%sabout/" $base)
+	"knowsAbout" (slice "6G" "Edge computing" "Multi-access edge computing (MEC)" "Internet of Things" "Embedded systems" "Machine learning")
+	"sameAs" (slice
+		"https://orcid.org/0000-0002-1192-2786"
+		"https://www.scopus.com/authid/detail.uri?authorId=57210601059"
+		"https://github.com/chandrashakera"
+		"https://www.linkedin.com/in/chandra-shaker-arrabotu/")
+-}}
+{{- $data := dict -}}
+{{- if .IsHome -}}
+	{{- $site := dict
+		"@type" "WebSite"
+		"@id" (printf "%s#website" $base)
+		"name" site.Title
+		"url" $base
+		"publisher" (dict "@id" $personID)
+	-}}
+	{{- $data = dict "@context" "https://schema.org" "@graph" (slice $site $person) -}}
+{{- else -}}
+	{{- $data = dict
+		"@context" "https://schema.org"
+		"@type" "ProfilePage"
+		"@id" (printf "%sabout/#profilepage" $base)
+		"url" (printf "%sabout/" $base)
+		"name" .Title
+		"mainEntity" $person
+	-}}
+{{- end -}}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{- end -}}

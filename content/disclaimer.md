@@ -6,8 +6,6 @@ url: "/disclaimer/"
 summary: "Disclaimer for chandrashaker.in - Important legal information"
 ---
 
-# Disclaimer
-
 **Last Updated:** February 6, 2026
 
 ---

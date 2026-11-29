@@ -23,21 +23,7 @@ copyright = "© 2026 Chandra Shaker · [Privacy Policy](/privacy-policy/) · [Di
 
 [params]
   googleFontsLink = false
-  description = "Latest AI and technology news, US stock market and Indian finance insights, free engineering courses, and tech, government & private sector job opportunities for Indian professionals and students."
-  keywords = [
-    "AI news India",
-    "stock market India",
-    "US stocks for Indians",
-    "engineering courses online",
-    "AI ML course India",
-    "tech jobs India",
-    "government jobs India",
-    "embedded systems course",
-    "Python course free",
-    "finance tips India",
-    "Indian IT stocks",
-    "cryptocurrency India"
-  ]
+  description = "Academic explainers on 6G, edge computing, IoT security and emerging technologies, plus free tools for students and teachers, by Chandra Shaker."
   author = "Chandra Shaker"
   dateformat = "January 2, 2006"
   opengraph = true
@@ -83,8 +69,7 @@ copyright = "© 2026 Chandra Shaker · [Privacy Policy](/privacy-policy/) · [Di
 
   # Social links
   [params.social]
-    youtube = "https://youtube.com/@chandrasedu"
-    linkedin = "https://linkedin.com/in/chandrashaker"
+    linkedin = "https://www.linkedin.com/in/chandra-shaker-arrabotu/"
     github = "https://github.com/chandrashakera"
 
 # Menu

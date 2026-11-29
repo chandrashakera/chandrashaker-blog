@@ -6,8 +6,6 @@ url: "/privacy-policy/"
 summary: "Privacy Policy for chandrashaker.in - How we collect, use, and protect your data"
 ---
 
-# Privacy Policy
-
 **Last Updated:** February 6, 2026
 
 **Effective Date:** February 6, 2026

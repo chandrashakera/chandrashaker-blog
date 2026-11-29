@@ -1,12 +1,12 @@
 ---
 title: "Contact"
 date: 2026-02-06
-layout: "page"
+type: "page"
+sidebar: false
 url: "/contact/"
 summary: "Get in touch with Chandra Shaker"
+description: "Contact Chandra Shaker for feedback on free tools, corrections to any post, or questions about 6G, edge computing and emerging technologies."
 ---
-
-# Contact
 
 I'd love to hear from you! Whether you have questions, feedback, collaboration ideas, or just want to say hi, feel free to reach out.
 
@@ -25,7 +25,6 @@ I'd love to hear from you! Whether you have questions, feedback, collaboration i
 **LinkedIn:** https://www.linkedin.com/in/chandra-shaker-arrabotu/  
 **Twitter/X:** https://x.com/ACShaker  
 **GitHub:** https://github.com/chandrashakera  
-**YouTube:** https://www.youtube.com/@chandrasedu
 
 ---
 
@@ -95,10 +94,7 @@ Have an idea for a blog post or topic you'd like me to cover?
 **Email:** mailchandrasedu@gmail.com
 **Subject:** "Content Suggestion: [Topic]"
 
-**Topics I cover:**
-- Technology (AI, semiconductors, tech trends)
-- Finance (Indian markets, US stocks, investing)
-- Careers (job market, skill development, industry insights)
+**Topics I cover:** 6G, edge computing, IoT security and emerging technologies; feedback on my free tools; corrections to any post.
 
 I can't promise to cover every suggestion, but I read all of them!
 
@@ -107,7 +103,6 @@ I can't promise to cover every suggestion, but I read all of them!
 ## ❓ Questions
 
 Have a question about:
-- **Investing in India or US stocks?**
 - **Career guidance for engineers?**
 - **Technology or research topics?**
 
@@ -143,20 +138,6 @@ For professional advice, please consult qualified professionals.
 
 ---
 
-## 📝 Newsletter
-
-Want to receive updates on new posts and insights?
-
-**Newsletter signup coming soon!**
-
-I'll send:
-- Weekly or bi-weekly summaries of new posts
-- Exclusive tips and analysis
-- Curated resources
-- No spam, ever
-
----
-
 ## 🔒 Privacy
 
 When you contact me:
@@ -179,8 +160,6 @@ When you contact me:
 ---
 
 ## 🌐 Other Ways to Engage
-
-**Comments:** Leave a comment on any blog post - I read and respond to comments regularly!
 
 **Social Media:** Connect with me on LinkedIn or Twitter for quicker interactions and discussions.
 

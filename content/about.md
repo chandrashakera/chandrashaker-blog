@@ -1,42 +1,39 @@
 ---
-title: "About"
+title: "About Chandra Shaker"
 url: "/about/"
 type: "page"
 sidebar: false
-summary: "Assistant Professor, Researcher, Investor"
-ShowReadingTime: false
-ShowBreadCrumbs: false
-ShowPostNavLinks: false
-ShowWordCount: false
+description: "Chandra Shaker is an engineering professor with 15+ years of teaching, explaining 6G, edge computing and emerging technologies for engineers and students."
+summary: "Engineering professor explaining 6G, edge computing and emerging technologies."
 ---
 
+## Hi, I'm Chandra Shaker
 
-# Hi, I'm Chandra Shaker 👋
+I'm an Assistant Professor in Electronics & Telematics Engineering with more than 15 years of teaching experience. On this site I explain emerging technologies (6G, edge computing, IoT security and post-quantum cryptography) the way I would in a classroom: with diagrams, worked numericals, comparisons and the questions students actually ask.
 
-I'm an Assistant Professor who writes about **technology, investments, and career insights** that actually matter to working professionals and students.
+I also build small, free tools for students and teachers, and I write about how I built them.
 
-## My Background
+## Background
 
-- **Assistant Professor** with 14+ years teaching experience
-- **PhD Researcher** in edge computing and optimization algorithms
-- **Active Investor** managing portfolios in Indian and US markets
-- **Industry Collaborator** working with companies like Silicon Labs 
-- **Published Researcher** with patents and academic publications
+- **Teaching:** 15+ years teaching engineering courses including AI, machine learning, embedded systems and digital electronics
+- **Research:** PhD candidate at Amrita Vishwa Vidyapeetham, working in edge computing and bio-inspired optimization
+- **Qualifications:** UGC NET (Electronic Science)
+- **Patents and publications:** 4 patents filed (2024) and peer-reviewed research publications ([Scopus profile](https://www.scopus.com/authid/detail.uri?authorId=57210601059))
+- **Mentoring:** mentored a national-winning team at Smart India Hackathon 2022
+- **Industry collaboration:** IoT work with Silicon Labs
 
-## This Website
+## What you'll find here
 
-I share:
-- **Technology News:** Latest AI, IoT, and hardware advancements
-- **Investments:** Investment insights in Indian and US markets
-- **Career Guidance:** Jobs, internships, hackathons for engineers
-- **Tutorials:** Practical engineering and coding guides
+- **Next-Gen Networks Explained:** in-depth explainers on 6G, edge computing and MEC, IoT security and post-quantum cryptography, with numericals, comparisons, simulations, project ideas and viva questions.
+- **What I Built:** walkthroughs of the tools I build, like the free apps at [apps.chandrashaker.in](https://apps.chandrashaker.in).
 
-## Contact
+## How I write
 
-- Email: mailchandrasedu@gmail.com
-- YouTube: [@chandrasedu](https://youtube.com/@chandrasedu)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/chandra-shaker-arrabotu/)
+Every explainer is based on primary sources (3GPP, ITU-R, IEEE, NIST), checked before publishing, and updated as standards change. Spotted an error? [Tell me](/contact/).
 
----
+## Find me elsewhere
 
-*Disclaimer: Content on this site is for educational purposes. Investment content is not financial advice. Consult professionals before making financial decisions.*
+- [LinkedIn](https://www.linkedin.com/in/chandra-shaker-arrabotu/)
+- [ORCID](https://orcid.org/0000-0002-1192-2786)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57210601059)
+- [GitHub](https://github.com/chandrashakera)
