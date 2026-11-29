@@ -1,5 +1,6 @@
 /privacy/ /privacy-policy/ 301
 /privacy /privacy-policy/ 301
+/categories/dev-logs/ /categories/what-i-built/ 301
 
 # Removed PAIML/GenAI course category & tag pages -> courses site
 /categories/courses/ https://courses.chandrashaker.in/ 301

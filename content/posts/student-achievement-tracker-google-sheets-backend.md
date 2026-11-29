@@ -1,10 +1,11 @@
 ---
 title: "How I Built a Free Student Certificate Tracker Using Google Sheets"
 slug: "student-achievement-tracker-google-sheets-backend"
-date: 2026-09-17
+date: 2026-09-17T00:00:00+05:30
 description: "How I built a zero-cost student certificate tracker using Google Sheets, Apps Script, and Gemini's vision API — full stack breakdown, schema, and the OCR decision that didn't work."
 tags: ["app-dev-log", "google-apps-script", "google-sheets", "gemini-api", "edtech"]
-categories: ["Dev Logs"]
+categories: ["What I Built"]
+images: ["/images/student-tracker-hero.png"]
 thumbnail: "/images/student-tracker-hero.png"
 draft: false
 ---

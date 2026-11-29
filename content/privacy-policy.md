@@ -1,12 +1,14 @@
 ---
 title: "Privacy Policy"
 date: 2026-02-06
-layout: "page"
+type: "page"
+sidebar: false
 url: "/privacy-policy/"
 summary: "Privacy Policy for chandrashaker.in - How we collect, use, and protect your data"
+description: "Privacy Policy for chandrashaker.in: what data this site collects, how it is used, and your rights under India's DPDP Act, GDPR and CCPA."
 ---
 
-**Last Updated:** February 6, 2026
+**Last Updated:** November 29, 2026
 
 **Effective Date:** February 6, 2026
 
@@ -155,7 +157,7 @@ We may display advertisements through third-party advertising networks:
 
 Our website may contain affiliate links to products and services. When you click an affiliate link and make a purchase, we may earn a commission at no additional cost to you.
 
-**Current Affiliate Programs:** None active yet
+**Current Affiliate Programs:** Some archived posts republished from chandrashaker.com contain referral links. See [Disclaimer, section 3.1](/disclaimer/).
 
 **Future Affiliate Programs May Include:**
 - Amazon Associates
@@ -364,5 +366,5 @@ chandrashaker.in links to other tools I've built (currently at apps.chandrashake
 ---
 
 **Version:** 1.1  
-**Last Updated:** August 2026  
+**Last Updated:** November 29, 2026  
 **Effective Date:** February 6, 2026

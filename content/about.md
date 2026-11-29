@@ -29,7 +29,7 @@ I also build small, free tools for students and teachers, and I write about how 
 
 ## How I write
 
-Every explainer is based on primary sources (3GPP, ITU-R, IEEE, NIST), checked before publishing, and updated as standards change. Spotted an error? [Tell me](/contact/).
+Every explainer is based on primary sources (3GPP, ITU-R, IEEE, NIST), checked before publishing, and updated as standards change. Read the [editorial policy](/editorial-policy/). Spotted an error? [Tell me](/contact/).
 
 ## Find me elsewhere
 

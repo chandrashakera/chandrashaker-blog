@@ -1,0 +1,12 @@
+{{- with site.Params.authorProfile }}
+<aside class="author-box" aria-label="About the author">
+	{{- with .avatar }}
+	<img class="author-box__avatar" src="{{ . | relURL }}" alt="{{ $.Site.Params.authorProfile.name }}" width="72" height="72" loading="lazy" decoding="async">
+	{{- end }}
+	<div class="author-box__body">
+		<p class="author-box__name">Written by <a href="{{ .about | relURL }}">{{ .name }}</a></p>
+		{{- with .role }}<p class="author-box__role">{{ . }}</p>{{ end }}
+		{{- with .bio }}<p class="author-box__bio">{{ . }}</p>{{ end }}
+	</div>
+</aside>
+{{- end }}

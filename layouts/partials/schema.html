@@ -1,12 +1,13 @@
 {{- $isAbout := and .IsPage (eq .RelPermalink "/about/") -}}
-{{- if or .IsHome $isAbout -}}
+{{- $isNew := partial "is-new-post.html" . -}}
+{{- if or .IsHome $isAbout $isNew -}}
 {{- $base := site.Home.Permalink -}}
 {{- $personID := printf "%s#person" $base -}}
 {{- $person := dict
 	"@type" "Person"
 	"@id" $personID
 	"name" "Chandra Shaker"
-	"alternateName" "A. Chandra Shaker Arrabotu"
+	"alternateName" (slice "Chandra Shaker Arrabotu" "A. Chandra Shaker")
 	"jobTitle" "Assistant Professor"
 	"url" (printf "%sabout/" $base)
 	"knowsAbout" (slice "6G" "Edge computing" "Multi-access edge computing (MEC)" "Internet of Things" "Embedded systems" "Machine learning")
@@ -26,7 +27,7 @@
 		"publisher" (dict "@id" $personID)
 	-}}
 	{{- $data = dict "@context" "https://schema.org" "@graph" (slice $site $person) -}}
-{{- else -}}
+{{- else if $isAbout -}}
 	{{- $data = dict
 		"@context" "https://schema.org"
 		"@type" "ProfilePage"
@@ -35,6 +36,41 @@
 		"name" .Title
 		"mainEntity" $person
 	-}}
+{{- else -}}
+	{{- $author := dict "@type" "Person" "@id" $personID "name" "Chandra Shaker" "url" (printf "%sabout/" $base) -}}
+	{{- $imgURL := "" -}}
+	{{- with .Params.images }}{{ with index . 0 }}
+		{{- with resources.Get (strings.TrimPrefix "/" .) }}{{ $imgURL = .Permalink }}{{ else }}{{ $imgURL = . | absURL }}{{ end -}}
+	{{ end }}{{ end -}}
+	{{- $blog := dict
+		"@type" "BlogPosting"
+		"@id" (printf "%s#article" .Permalink)
+		"headline" .Title
+		"description" (.Description | default (.Summary | plainify | truncate 160))
+		"datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+		"dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+		"mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+		"inLanguage" "en-IN"
+		"author" $author
+		"publisher" $author
+	-}}
+	{{- if $imgURL }}{{ $blog = merge $blog (dict "image" (slice $imgURL)) }}{{ end -}}
+	{{- $crumbs := dict
+		"@type" "BreadcrumbList"
+		"itemListElement" (slice
+			(dict "@type" "ListItem" "position" 1 "name" "Home" "item" $base)
+			(dict "@type" "ListItem" "position" 2 "name" "Blog" "item" (printf "%sposts/" $base))
+			(dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink))
+	-}}
+	{{- $graph := slice $blog $crumbs -}}
+	{{- with .Params.faq }}
+		{{- $qs := slice -}}
+		{{- range . }}
+			{{- $qs = $qs | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" (.a | markdownify | plainify))) -}}
+		{{- end }}
+		{{- $graph = $graph | append (dict "@type" "FAQPage" "mainEntity" $qs) -}}
+	{{- end }}
+	{{- $data = dict "@context" "https://schema.org" "@graph" $graph -}}
 {{- end -}}
 <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
 {{- end -}}

@@ -1,0 +1,11 @@
+{{- with .Params.faq }}
+<section class="faq">
+	<h2 id="faq">Frequently asked questions</h2>
+	{{- range . }}
+	<div class="faq__item">
+		<h3 class="faq__question">{{ .q }}</h3>
+		<div class="faq__answer">{{ .a | markdownify }}</div>
+	</div>
+	{{- end }}
+</section>
+{{- end }}

@@ -1,0 +1,10 @@
+{{- with .Params.references }}
+<section class="references">
+	<h2 id="references">References</h2>
+	<ol class="references__list">
+		{{- range . }}
+		<li>{{ if .url }}<a href="{{ .url }}" rel="noopener">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</li>
+		{{- end }}
+	</ol>
+</section>
+{{- end }}

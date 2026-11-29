@@ -8,7 +8,7 @@ buildFuture = false
 buildExpired = false
 enableEmoji = false
 googleAnalytics = 'G-BFT23S4QJ3'
-copyright = "© 2026 Chandra Shaker · [Privacy Policy](/privacy-policy/) · [Disclaimer](/disclaimer/) · [Contact](/contact/)"
+copyright = "© 2026 Chandra Shaker · [Privacy Policy](/privacy-policy/) · [Disclaimer](/disclaimer/) · [Editorial Policy](/editorial-policy/) · [Sponsored Content Policy](/sponsored-content-policy/) · [Contact](/contact/)"
 
 [pagination]
   pagerSize = 10
@@ -67,6 +67,14 @@ copyright = "© 2026 Chandra Shaker · [Privacy Policy](/privacy-policy/) · [Di
     title = "Chandra Shaker"
     subtitle = "Where teaching meets building"
 
+  # Author box (new posts only)
+  [params.authorProfile]
+    name = "Chandra Shaker"
+    role = "Assistant Professor (Electronics & Telematics Engineering)"
+    bio = "15+ years teaching engineering. Writes about 6G, edge computing and emerging technologies."
+    avatar = ""
+    about = "/about/"
+
   # Social links
   [params.social]
     linkedin = "https://www.linkedin.com/in/chandra-shaker-arrabotu/"
@@ -98,6 +106,7 @@ copyright = "© 2026 Chandra Shaker · [Privacy Policy](/privacy-policy/) · [Di
   category = "categories"
   tag = "tags"
   series = "series"
+  cluster = "clusters"
 
 # Privacy
 [privacy]

@@ -210,3 +210,63 @@ body {
     line-height: 1.9 !important;
   }
 }
+
+/* Author box, references and FAQ (new posts only) */
+.author-box {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin: 32px 0 8px;
+  padding: 16px 18px;
+  background: #f5f8fd;
+  border-left: 4px solid #ff8f00;
+  border-radius: 4px;
+}
+
+.author-box__avatar {
+  flex: 0 0 auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-box__body p {
+  margin: 0 0 4px;
+  line-height: 1.5;
+}
+
+.author-box__name {
+  font-weight: 700;
+}
+
+.author-box__name a {
+  color: #1565c0;
+}
+
+.author-box__role {
+  color: #555;
+  font-size: 14px;
+}
+
+.author-box__bio {
+  font-size: 15px;
+}
+
+.references,
+.faq {
+  margin-top: 32px;
+}
+
+.references__list li {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+
+.faq__question {
+  margin: 20px 0 6px;
+}
+
+/* Homepage h1 is the logo title; keep it visually identical to the div it replaces */
+.logo h1.logo__title {
+  margin: 0;
+  padding: 0;
+}

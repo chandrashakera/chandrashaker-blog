@@ -16,11 +16,18 @@
 		<div class="content post__content clearfix">
 			{{ .Content }}
 		</div>
+		{{- if partial "is-new-post.html" . }}
+		{{- partial "references.html" . }}
+		{{- partial "faq.html" . }}
+		{{- end }}
 		{{ partial "ad-slot.html" (dict "slot" "in_article_bottom" "page" .) }}
 		{{- if .Params.tags }}
 		<footer class="post__footer">
 			{{ partial "post_tags.html" . }}
 		</footer>
+		{{- end }}
+		{{- if partial "is-new-post.html" . }}
+		{{- partial "author-box.html" . }}
 		{{- end }}
 	</article>
 </main>

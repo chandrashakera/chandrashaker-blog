@@ -1,12 +1,14 @@
 ---
 title: "Disclaimer"
 date: 2026-02-06
-layout: "page"
+type: "page"
+sidebar: false
 url: "/disclaimer/"
 summary: "Disclaimer for chandrashaker.in - Important legal information"
+description: "Disclaimer for chandrashaker.in: content is educational, not financial, tax or professional advice, with affiliate and sponsorship disclosures."
 ---
 
-**Last Updated:** February 6, 2026
+**Last Updated:** November 29, 2026
 
 ---
 
@@ -359,6 +361,14 @@ If any provision of this Disclaimer is found invalid or unenforceable, the remai
 
 ---
 
+## 19. Technical and Academic Content
+
+Explainers and technical articles on this Website are educational. Standards and technologies, such as 6G and edge computing, are still evolving, so details may change after a post is published. Please check the primary sources cited in each post (3GPP, ITU-R, IEEE, NIST and similar) before relying on any specification, number or date.
+
+Views expressed on this site are my own.
+
+---
+
 ## Agreement
 
 **By using chandrashaker.in, you acknowledge that you have read, understood, and agree to this Disclaimer.**
@@ -390,4 +400,4 @@ If any provision of this Disclaimer is found invalid or unenforceable, the remai
 ---
 
 **Version:** 1.0  
-**Last Updated:** February 6, 2026
+**Last Updated:** November 29, 2026
